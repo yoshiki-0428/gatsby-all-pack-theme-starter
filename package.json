@@ -59,7 +59,7 @@
     "gatsby-plugin-react-helmet": "^3.2.1",
     "gatsby-plugin-robots-txt": "^1.5.1",
     "gatsby-plugin-sass": "^2.3.12",
-    "gatsby-plugin-sharp": "^2.5.4",
+    "gatsby-plugin-sharp": "^5.16.0",
     "gatsby-plugin-sitemap": "^2.4.7",
     "gatsby-plugin-twitter": "^2.3.10",
     "gatsby-remark-autolink-headers": "^2.2.1",
